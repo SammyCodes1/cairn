@@ -1,0 +1,3 @@
+[package]
+name = "cairn"
+edition = "2024"

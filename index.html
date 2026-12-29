@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cairn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gluten:wght@500;700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="sky" data-scene="title" id="sky">
+    <div class="ridge" aria-hidden="true"></div>
+    <div class="cairn-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+  </div>
+
+  <main class="book" id="book">
+    <header class="top">
+      <p class="mark">Cairn</p>
+      <p class="where" id="where">The ridge</p>
+    </header>
+
+    <section class="title-block" id="title-block">
+      <h1>One thing.<br>One night.</h1>
+      <p class="lede">You are carrying a satchel to the lodge. Above the last trees the storm has eaten the path. A crate holds a lamp, a rope, and a fish. Your hands close around one.</p>
+      <button class="go" id="begin" type="button">Step off the shelf</button>
+    </section>
+
+    <section class="play" id="play" hidden>
+      <ol class="map" id="map"></ol>
+      <p class="warmth" id="warmth" aria-live="polite"></p>
+      <p class="carry" id="carry"></p>
+      <h1 id="heading"></h1>
+      <p class="prose" id="prose"></p>
+      <p class="note" id="note" role="status"></p>
+      <div class="choices" id="choices"></div>
+    </section>
+
+    <footer class="foot">
+      <button class="text" id="again" type="button" hidden>Walk it again</button>
+      <p>A Lofi ridge adventure for CLAY III. The same steps live in <code>packages/cairn</code>.</p>
+      <p id="chain" class="chain"></p>
+    </footer>
+  </main>
+
+  <script src="rules.js"></script>
+  <script src="chain.js"></script>
+  <script src="play.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cairn">
+  <rect width="64" height="64" rx="10" fill="#232d41"/>
+  <rect x="26" y="40" width="12" height="8" fill="#c8dcf7"/>
+  <rect x="22" y="32" width="20" height="8" fill="#a8b8ed"/>
+  <rect x="28" y="22" width="8" height="10" fill="#d6e0e5"/>
+  <circle cx="32" cy="16" r="3" fill="#4F76FF"/>
+</svg>
